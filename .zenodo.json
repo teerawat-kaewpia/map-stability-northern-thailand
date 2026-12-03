@@ -2,7 +2,7 @@
   "title": "How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: replication package (code, test points, derived data and pre-registration records)",
   "upload_type": "software",
   "version": "1.1.0",
-  "description": "<p>Replication package for Kaewpia, T.; Changruenngam, T.; Suantai, S.; Prommai, T.; Klinhnu, J. How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: Evidence from Northern Thailand. Geographies (MDPI).</p><p>Contents: analysis code, the shared test points (restricted values removed), all derived result tables and post hoc outputs, the pre-declaration with Amendments 1-4 (six registry identifiers redacted), and SHA-256 records for every input, output and released file.</p><p>Not included: firm coordinates (DIW registry), the Royal Forest Department forest layer and the outputs derived from it, and the State Railway of Thailand planned-railway alignment and its distance raster. See README, section 'Available and not available'.</p>",
+  "description": "<p>Replication package for Kaewpia, T.; Changruenngam, T.; Suantai, S.; Prommai, T.; Klinhnu, J. How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: Evidence from Northern Thailand. Geographies 2026, 6(4), 129. https://doi.org/10.3390/geographies6040129</p><p>Contents: analysis code, the shared test points (restricted values removed), all derived result tables and post hoc outputs, the pre-declaration with Amendments 1-4 (six registry identifiers redacted), and SHA-256 records for every input, output and released file.</p><p>Not included: firm coordinates (DIW registry), the Royal Forest Department forest layer and the outputs derived from it, and the State Railway of Thailand planned-railway alignment and its distance raster. See README, section 'Available and not available'.</p>",
   "creators": [
     {"name": "Kaewpia, Teerawat", "affiliation": "Chiang Rai Rajabhat University", "orcid": "0009-0003-2329-4128"},
     {"name": "Changruenngam, Thanayut", "affiliation": "Chiang Rai Rajabhat University", "orcid": "0000-0002-3483-0278"},
@@ -20,5 +20,8 @@
   ],
   "license": "MIT",
   "notes": "Licensed by component: code under MIT; derived tables, pre-registration documents and integrity records under CC BY 4.0; the test points under ODbL 1.0 (values derived from OpenStreetMap). See LICENSE.",
-  "access_right": "open"
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "10.3390/geographies6040129", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "publication-article"}
+  ]
 }

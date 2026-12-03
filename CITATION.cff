@@ -37,6 +37,11 @@ preferred-citation:
   type: article
   title: "How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: Evidence from Northern Thailand"
   journal: "Geographies"
+  year: 2026
+  volume: 6
+  issue: 4
+  start: "129"
+  doi: "10.3390/geographies6040129"
   authors:
     - family-names: Kaewpia
       given-names: Teerawat

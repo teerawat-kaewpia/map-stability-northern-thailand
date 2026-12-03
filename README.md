@@ -2,9 +2,9 @@
 
 Replication package for the article:
 
-Kaewpia, T.; Changruenngam, T.; Suantai, S.; Prommai, T.; Klinhnu, J. *How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: Evidence from Northern Thailand.* Submitted to *Geographies* (MDPI), manuscript ID geographies-4643561. The article was submitted as "Comparable Accuracy, Divergent Hotspots: A Pre-specified Crossed Experiment on Background Radius and Algorithm Choice in Industrial-Location Suitability Mapping, Northern Thailand" and retitled in revision.
+Kaewpia, T.; Changruenngam, T.; Suantai, S.; Prommai, T.; Klinhnu, J. *How Background Sampling and Algorithm Choice Change Industrial-Location Suitability Maps: Evidence from Northern Thailand.* *Geographies* **2026**, *6*(4), 129. https://doi.org/10.3390/geographies6040129 The article was submitted as "Comparable Accuracy, Divergent Hotspots: A Pre-specified Crossed Experiment on Background Radius and Algorithm Choice in Industrial-Location Suitability Mapping, Northern Thailand" and retitled in revision.
 
-**Status:** under review, revised version submitted in November 2026. **DOI:** version 1.0.0 of this package (as submitted) is https://doi.org/10.5281/zenodo.23205753. Version 1.1.0 adds the analyses requested in peer review.
+**Status:** published on 1 December 2026. **DOI of this package:** version 1.0.0 (as submitted) is https://doi.org/10.5281/zenodo.23205753, and version 1.1.0, cited in the article's Data Availability Statement, is https://doi.org/10.5281/zenodo.24361144. Version 1.1.0 adds the analyses requested in peer review.
 
 The experiment crosses six background radii (1, 5, 10, 20, 25 km and R∞) with three algorithms (random forest, XGBoost, logistic regression), each fitted under five pre-declared background draws (seeds 42, 0, 1, 7, 2024). It evaluates them by leave-one-province-out validation, an administrative province holdout, over nine provinces of upper Northern Thailand, on shared test sets, and maps each configuration on a common 500 m grid (382,056 valid cells, WGS 84 / UTM zone 47N, EPSG:32647).
 
